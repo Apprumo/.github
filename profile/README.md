@@ -10,8 +10,8 @@ O Apprumo centraliza a vida financeira do usuário: despesas, rendas, cartões d
 
 | Repositório | Stack | Papel |
 |---|---|---|
-| [**apprumo-backend**](../../../apprumo-backend) | Python 3.12+ · Django 6.1 · DRF · PostgreSQL | API REST (`/api/v1/`), regras de negócio e todos os cálculos financeiros |
-| [**apprumo-frontend**](../../../apprumo-frontend) | Angular 22 · Spartan/ui · Tailwind v4 | SPA que consome a API e apresenta os dados ao usuário |
+| [**backend**](https://github.com/Apprumo/backend) | Python 3.12+ · Django 6.1 · DRF · PostgreSQL | API REST (`/api/v1/`), regras de negócio e todos os cálculos financeiros |
+| [**frontend**](https://github.com/Apprumo/frontend) | Angular 22 · Spartan/ui · Tailwind v4 | SPA que consome a API e apresenta os dados ao usuário |
 
 ---
 
